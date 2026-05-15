@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forma y Figura — Forja tu Leyenda</title>
+<link rel="stylesheet" href="estilos/styles.css">
+</head>
+<body>
+
+<div class="overlay-movil" id="overlayMovil"></div>
+
+<nav class="barra-navegacion" id="barraNavegacion">
+  <div class="contenedor">
+    <a href="index.html" class="enlace-logo">
+      <div class="icono-logo">FyF</div>
+      FORMA Y <span>FIGURA</span>
+    </a>
+    <ul class="enlaces-navegacion">
+      <li><a href="#instalaciones">Instalaciones</a></li>
+      <li><a href="#planes">Planes</a></li>
+      <li><a href="#testimonios">Testimonios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  
+    <div class="acciones-navegacion" id="accionesNav">
+      <a href="sitio/login.html" class="boton boton-contorno">Iniciar Sesión</a>
+      <a href="sitio/registro.html" class="boton boton-primario">Únete Ahora</a>
+    </div>
+    <button class="hamburguesa" id="hamburguesa" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<nav class="menu-movil" id="menuMovil">
+  <button class="cerrar-movil" id="cerrarMovil" aria-label="Cerrar menú">✕</button>
+  <a href="#instalaciones" class="enlace-menu-movil">Instalaciones</a>
+  <a href="#planes" class="enlace-menu-movil">Planes</a>
+  <a href="#testimonios" class="enlace-menu-movil">Testimonios</a>
+  <a href="#contacto" class="enlace-menu-movil">Contacto</a>
+  <div id="menuMovilAuth" style="border-top: 1px solid rgba(204, 17, 17,0.2); margin-top: 8px; padding-top: 20px;">
+    <a href="sitio/login.html" style="color: var(--rojo);">Iniciar Sesión</a>
+    <a href="sitio/registro.html" class="boton boton-primario" style="margin-top: 8px; justify-content: center; text-align:center;">Únete Ahora →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="seccion-principal" id="inicio">
+  <div class="fondo-principal"></div>
+  <div class="ruido-principal"></div>
+  <div class="cuadricula-principal"></div>
+  <div class="contenedor">
+    <div class="contenido-principal">
+      <div class="insignia-principal">
+        <span class="punto"></span>
+        Nuevo Equipamiento 2026
+      </div>
+      <h1 class="titulo-principal">
+        FORJA<br>
+        TU <span class="rojo">LEYENDA</span>
+      </h1>
+      <p class="descripcion-principal">
+        Más que un gimnasio. Un ecosistema de transformación donde atletas reales forjan resultados reales. Entrena con los mejores. Sé el mejor.
+      </p>
+      <div class="acciones-principal">
+        <a href="sitio/registro.html" class="boton boton-primario">
+          Comenzar Ahora
+          <svg viewBox="0 0 24 24" style="width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <button class="boton boton-contorno" id="botonVideoPrincipal">
+          ▶ Ver Video
+        </button>
+      </div>
+      <div class="estadisticas-principal">
+        <div class="estadistica">
+          <div class="numero-estadistica" id="contadorMiembros">1</div>
+          <div class="etiqueta-estadistica">Miembros Activos</div>
+        </div>
+        <div class="estadistica">
+          <div class="numero-estadistica">10<span>+</span></div>
+          <div class="etiqueta-estadistica">Años de Experiencia</div>
+        </div>
+        <div class="estadistica">
+          <div class="numero-estadistica">12<span>+</span></div>
+          <div class="etiqueta-estadistica">Entrenadores Cert.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="desplazamiento-principal">
+    <div class="linea-desplazamiento"></div>
+    Deslizar
+  </div>
+</section>
+
+<!-- VIDEO -->
+<section class="seccion-video">
+  <div class="contenedor">
+    <div class="etiqueta-seccion">Experiencia Forma y Figura</div>
+    <h2 class="titulo-seccion">UN NUEVO NIVEL<br>DE ENTRENAMIENTO</h2>
+    <div class="contenedor-video aparecer" id="contenedorVideo">
+      <div style="position:relative;width:100%;padding-bottom:56.25%;background:#000;border-radius:8px;overflow:hidden;">
+  <video
+    src="recursos/GymVideo.mp4"
+    style="position:absolute;inset:0;width:100%;height:100%;border:none;"
+    controls
+    muted
+    loop>
+  </video>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISIÓN -->
+<section class="seccion-mision">
+  <div class="contenedor">
+    <div class="cuadricula-mision">
+      <div class="texto-mision aparecer">
+        <div class="etiqueta-seccion">Misión &amp; Valores</div>
+        <h2 class="titulo-seccion">MÁS QUE<br>HIERRO Y<br>SUDOR</h2>
+        <p>En Forma y Figura creemos que el cuerpo sigue a la mente. Nuestra misión es crear un espacio donde cada persona — sin importar su punto de partida — pueda descubrir su máximo potencial físico y mental.</p>
+        <p>Somos una comunidad de apasionados. Entrenadores certificados, equipamiento de clase mundial y un ambiente que inspira desde el primer día.</p>
+        <div class="cuadricula-valores">
+          <div class="tarjeta-valor">
+            <div class="icono-valor"></div>
+            <h4>Intensidad</h4>
+            <p>Cada sesión importa. Cada repetición cuenta. Máximo esfuerzo, máximos resultados.</p>
+          </div>
+          <div class="tarjeta-valor">
+            <div class="icono-valor"></div>
+            <h4>Comunidad</h4>
+            <p>Crecemos juntos. Tu victoria es nuestra victoria. Tribu de campeones.</p>
+          </div>
+          <div class="tarjeta-valor">
+            <div class="icono-valor"></div>
+            <h4>Excelencia</h4>
+            <p>Estándares premium en cada detalle. Instalaciones, equipos y servicio de élite.</p>
+          </div>
+          <div class="tarjeta-valor">
+            <div class="icono-valor"></div>
+            <h4>Ciencia</h4>
+            <p>Metodología respaldada por evidencia. Entrenamiento inteligente, no solo duro.</p>
+          </div>
+        </div>
+      </div>
+      <div class="visual-mision aparecer">
+        <div class="imagen-mision"></div>
+        <div class="acento-mision"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTALACIONES -->
+<section class="seccion-galeria" id="instalaciones">
+  <div class="contenedor">
+    <div class="etiqueta-seccion">Nuestras Instalaciones</div>
+    <h2 class="titulo-seccion">DONDE LOS<br>CAMPEONES<br>SE FORJAN</h2>
+    <p class="subtitulo-seccion">Espacios diseñados para que entrenes sin límites, con la tecnología y el equipamiento que tu cuerpo merece.</p>
+    <div class="cuadricula-galeria aparecer">
+      <div class="item-galeria">
+        <div class="imagen-galeria"></div>
+        <div class="capa-galeria"><span class="leyenda-galeria">Área de Pesas Libre</span></div>
+      </div>
+      <div class="item-galeria">
+        <div class="imagen-galeria"></div>
+        <div class="capa-galeria"><span class="leyenda-galeria">Zona Cardio</span></div>
+      </div>
+      <div class="item-galeria">
+        <div class="imagen-galeria"></div>
+        <div class="capa-galeria"><span class="leyenda-galeria">Sala Funcional</span></div>
+      </div>
+      <div class="item-galeria">
+        <div class="imagen-galeria"></div>
+        <div class="capa-galeria"><span class="leyenda-galeria">Sala de Clases</span></div>
+      </div>
+      <div class="item-galeria">
+        <div class="imagen-galeria"></div>
+        <div class="capa-galeria"><span class="leyenda-galeria">Zona de Máquinas</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANES -->
+<section class="seccion-planes" id="planes">
+  <div class="contenedor">
+    <div class="etiqueta-seccion">Membresías</div>
+    <h2 class="titulo-seccion">ELIGE TU<br>PLAN</h2>
+    <p class="subtitulo-seccion">Sin contratos trampa. Sin letras pequeñas. Solo resultados. Cancela cuando quieras.</p>
+    <div class="cuadricula-planes aparecer">
+
+      <div class="tarjeta-plan">
+        <h3 class="nombre-plan">BÁSICO</h3>
+        <div class="precio-plan">
+          <span class="moneda-precio">$</span>
+          <span class="monto-precio">70</span>
+          <span class="periodo-precio">mil/mes</span>
+        </div>
+        <div class="divisor-plan"></div>
+        <ul class="caracteristicas-plan">
+          <li><span class="icono-check">✓</span> Acceso L-V (6am–10pm)</li>
+          <li><span class="icono-check">✓</span> Área de pesas y cardio</li>
+          <li><span class="icono-check">✓</span> 2 clases grupales/mes</li>
+          <li><span class="icono-check">✓</span> Evaluación inicial</li>
+          <li class="desactivado"><span class="icono-check">—</span> Clases ilimitadas</li>
+          <li class="desactivado"><span class="icono-check">—</span> Entrenador personal</li>
+          <li class="desactivado"><span class="icono-check">—</span> Nutrición + seguimiento</li>
+        </ul>
+        <a href="sitio/registro.html?plan=basico" class="boton boton-rojo-contorno">Elegir Básico</a>
+      </div>
+
+      <div class="tarjeta-plan destacado">
+        <div class="insignia-plan"> MÁS POPULAR</div>
+        <h3 class="nombre-plan">PRO</h3>
+        <div class="precio-plan">
+          <span class="moneda-precio">$</span>
+          <span class="monto-precio">100</span>
+          <span class="periodo-precio">mil/mes</span>
+        </div>
+        <div class="divisor-plan"></div>
+        <ul class="caracteristicas-plan">
+          <li><span class="icono-check">✓</span> Acceso 24/7 todos los días</li>
+          <li><span class="icono-check">✓</span> Todas las instalaciones</li>
+          <li><span class="icono-check">✓</span> Clases grupales ilimitadas</li>
+          <li><span class="icono-check">✓</span> 2 sesiones/mes con entrenador</li>
+          <li><span class="icono-check">✓</span> Seguimiento de progreso</li>
+          <li><span class="icono-check">✓</span> Plan nutricional básico</li>
+          <li class="desactivado"><span class="icono-check">—</span> Entrenador personal dedicado</li>
+        </ul>
+        <a href="sitio/registro.html?plan=pro" class="boton boton-primario" style="justify-content:center;">Elegir Pro</a>
+      </div>
+
+      <div class="tarjeta-plan">
+        <h3 class="nombre-plan">ÉLITE</h3>
+        <div class="precio-plan">
+          <span class="moneda-precio">$</span>
+          <span class="monto-precio">120</span>
+          <span class="periodo-precio">mil/mes</span>
+        </div>
+        <div class="divisor-plan"></div>
+        <ul class="caracteristicas-plan">
+          <li><span class="icono-check">✓</span> Acceso 24/7 + invitado</li>
+          <li><span class="icono-check">✓</span> Todas las instalaciones VIP</li>
+          <li><span class="icono-check">✓</span> Clases ilimitadas + exclusivas</li>
+          <li><span class="icono-check">✓</span> Entrenador personal dedicado</li>
+          <li><span class="icono-check">✓</span> Plan nutricional avanzado</li>
+          <li><span class="icono-check">✓</span> Análisis corporal mensual</li>
+          <li><span class="icono-check">✓</span> Prioridad en reservas</li>
+        </ul>
+        <a href="sitio/registro.html?plan=elite" class="boton boton-rojo-contorno">Elegir Élite</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="seccion-testimonios" id="testimonios">
+  <div class="contenedor">
+    <div class="etiqueta-seccion">Testimonios</div>
+    <h2 class="titulo-seccion">LA TRIBU<br>HABLA</h2>
+    <p class="subtitulo-seccion" style="margin-bottom:40px;">¿Ya eres miembro? Comparte tu experiencia con la comunidad.</p>
+
+    <div class="caja-testimonio-form aparecer" id="cajaTestimoniForm"></div>
+    <div class="cuadricula-testimonios" id="gridTestimonios"></div>
+
+    <div id="sinTestimonios" style="display:none; text-align:center; padding:48px 0; color:var(--gris-medio);">
+      <div style="font-size:48px;margin-bottom:16px;">💬</div>
+      <p style="font-family:var(--fuente-titulos);font-size:14px;letter-spacing:0.15em;text-transform:uppercase;">Sé el primero en compartir tu experiencia</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="seccion-contacto" id="contacto">
+  <div class="contenedor">
+    <div class="etiqueta-seccion">Contacto</div>
+    <h2 class="titulo-seccion">ESTAMOS<br>AQUÍ</h2>
+    <div class="cuadricula-contacto">
+      <form class="formulario-contacto" id="formularioContacto" novalidate>
+        <div class="fila-formulario">
+          <div class="grupo-formulario">
+            <label for="contacto-nombre">Nombre</label>
+            <input type="text" id="contacto-nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="grupo-formulario">
+            <label for="contacto-apellido">Apellido</label>
+            <input type="text" id="contacto-apellido" placeholder="Tu apellido" required>
+          </div>
+        </div>
+        <div class="grupo-formulario">
+          <label for="contacto-email">Correo Electrónico</label>
+          <input type="email" id="contacto-email" placeholder="correo@ejemplo.com" required>
+        </div>
+        <div class="grupo-formulario">
+          <label for="contacto-tel">Teléfono</label>
+          <input type="tel" id="contacto-tel" placeholder="+57 300 000 0000">
+        </div>
+        <div class="grupo-formulario">
+          <label for="contacto-plan">Plan de Interés</label>
+          <select id="contacto-plan">
+            <option value="">Selecciona un plan</option>
+            <option value="basico">Plan Básico — $70.000/mes</option>
+            <option value="pro">Plan Pro — $100.000/mes</option>
+            <option value="elite">Plan Élite — $120.000/mes</option>
+            <option value="info">Información General</option>
+          </select>
+        </div>
+        <div class="grupo-formulario">
+          <label for="contacto-mensaje">Mensaje</label>
+          <textarea id="contacto-mensaje" placeholder="¿En qué podemos ayudarte?"></textarea>
+        </div>
+        <button type="submit" class="boton boton-primario" style="width:100%;justify-content:center;" id="botonContacto">
+          <span id="textoContacto">Enviar Mensaje</span>
+          <span>→</span>
+        </button>
+      </form>
+
+      <div class="info-contacto">
+        <div class="item-info">
+          <div class="icono-info">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          </div>
+          <div>
+            <div class="etiqueta-info">Ubicación</div>
+            <div class="valor-info">Cra. 36 #86B-94, Manrique San Blas<br>Calle 96 #39-21, Manrique Guadalupe<br>Medellín, Antioquia, Colombia</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <div class="icono-info">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          </div>
+          <div>
+            <div class="etiqueta-info">Teléfono / WhatsApp</div>
+            <div class="valor-info">
+              <a href="https://wa.me/573012935496" target="_blank" style="color:inherit;text-decoration:none;">+57 301 293 5496</a>
+            </div>
+          </div>
+        </div>
+        <div class="item-info">
+          <div class="icono-info">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </div>
+          <div>
+            <div class="etiqueta-info">Correo</div>
+            <div class="valor-info">
+              <a href="mailto:info@formayfigura.com.co" style="color:inherit;text-decoration:none;">info@formayfigura.com.co</a>
+            </div>
+          </div>
+        </div>
+        <div class="item-info">
+          <div class="icono-info">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </div>
+          <div>
+            <div class="etiqueta-info">Instagram</div>
+            <div class="valor-info">
+              <a href="https://www.instagram.com/formayfigurapro/" target="_blank" style="color:var(--rojo);text-decoration:none;">@formayfigurapro</a>
+            </div>
+          </div>
+        </div>
+        <div class="item-info">
+          <div class="icono-info">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+          </div>
+          <div>
+            <div class="etiqueta-info">Horarios</div>
+            <div class="valor-info">Lunes a Viernes: 4:00am – 1:00am<br>Sábados y Domingos: 6:00am – 4:00pm</div>
+          </div>
+        </div>
+        <div class="mapa-embebido">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0!2d-75.5500465!3d6.2800552!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e44298cbbe9d86d%3A0x657224989b0ad747!2sGimnasio%20Forma!5e0!3m2!1ses!2sco!4v1715000000000!5m2!1ses!2sco"
+            allowfullscreen="" loading="lazy" title="Mapa Forma y Figura — Manrique San Blas" referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="seccion-cta">
+  <div class="contenedor" style="position:relative;z-index:2;">
+    <div class="etiqueta-seccion" style="justify-content:center;">Únete a la Tribu</div>
+    <h2>¿LISTO PARA<br><span style="color:var(--rojo);">TRANSFORMARTE?</span></h2>
+    <div class="acciones-cta">
+      <a href="sitio/registro.html" class="boton boton-primario" style="font-size:15px;padding:18px 42px;">Empezar Ahora</a>
+      <a href="#contacto" class="boton boton-contorno" style="font-size:15px;padding:18px 42px;">Hablar con un Asesor</a>
+    </div>
+  </div>
+</section>
+
+<!-- PIE -->
+<footer class="pie-pagina">
+  <div class="contenedor">
+    <div class="cuadricula-pie">
+      <div class="marca-pie">
+        <a href="index.html" class="enlace-logo" style="font-size:20px;">
+          <div class="icono-logo" style="font-size:10px;">FyF</div>
+          FORMA Y <span>FIGURA</span>
+        </a>
+        <p>Más que un gimnasio — un ecosistema de transformación donde atletas reales forjan resultados reales.</p>
+        <div style="display:flex;gap:16px;margin-top:16px;align-items:center;">
+          <a href="https://www.instagram.com/formayfigurapro/" target="_blank" title="Instagram" style="color:var(--gris-medio);text-decoration:none;transition:color 0.2s;display:inline-flex;" onmouseover="this.style.color='var(--rojo)'" onmouseout="this.style.color='var(--gris-medio)'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://wa.me/573012935496" target="_blank" title="WhatsApp" style="color:var(--gris-medio);text-decoration:none;transition:color 0.2s;display:inline-flex;" onmouseover="this.style.color='var(--rojo)'" onmouseout="this.style.color='var(--gris-medio)'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+          </a>
+          <a href="mailto:info@formayfigura.com.co" title="Email" style="color:var(--gris-medio);text-decoration:none;transition:color 0.2s;display:inline-flex;" onmouseover="this.style.color='var(--rojo)'" onmouseout="this.style.color='var(--gris-medio)'">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="col-pie">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#instalaciones">Instalaciones</a></li>
+          <li><a href="#planes">Planes</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-pie">
+        <h4>Membresías</h4>
+        <ul>
+          <li><a href="sitio/registro.html?plan=basico">Plan Básico</a></li>
+          <li><a href="sitio/registro.html?plan=pro">Plan Pro</a></li>
+          <li><a href="sitio/registro.html?plan=elite">Plan Élite</a></li>
+        </ul>
+      </div>
+      <div class="col-pie">
+        <h4>Mi Cuenta</h4>
+        <ul>
+          <li><a href="sitio/login.html">Iniciar Sesión</a></li>
+          <li><a href="sitio/registro.html">Registrarse</a></li>
+          <li><a href="sitio/dashboard.html">Panel</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="inferior-pie">
+      <span>© 2026 Forma y Figura Gym. Todos los derechos reservados.</span>
+      <span>FORJA TU LEYENDA</span>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL VIDEO -->
+<div class="modal-video" id="modalVideo">
+  <div class="modal-video-contenido">
+    <button class="cerrar-modal-video" id="cerrarModalVideo" aria-label="Cerrar video">✕</button>
+    <video id="videoPrincipal" controls>
+      <source src="recursos/GymVideo.mp4" type="video/mp4">
+    </video>
+  </div>
+</div>
+
+<div id="notificacion" class="notificacion"></div>
+<script src="javascript/main.js"></script>
+</body>
+</html>
